@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="288" viewBox="0 0 1000 288" role="img" aria-labelledby="title desc">
+<title id="title">Discord Server Bridge</title><desc id="desc">Статистика Discord для администраторов в Telegram.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#151a38"/><stop offset="1" stop-color="#081421"/></linearGradient>
+ <linearGradient id="line" x2="1" y2="0"><stop stop-color="#9a91ff"/><stop offset="1" stop-color="#50d0ed"/></linearGradient>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#adc3ff" opacity=".16"/></pattern>
+</defs>
+<rect x="1" y="1" width="998" height="286" rx="26" fill="url(#bg)" stroke="#343c62"/>
+<path d="M578 1h395a26 26 0 0 1 26 26v234a26 26 0 0 1-26 26H578z" fill="url(#dots)"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+ <rect x="48" y="41" width="205" height="31" rx="15.5" fill="#262950" stroke="#48497b"/>
+ <circle cx="64" cy="56.5" r="3.5" fill="#a9a0ff"/>
+ <text x="77" y="61" fill="#d9d4ff" font-size="12" font-weight="700" letter-spacing="1.25">DISCORD BOT</text>
+ <text x="46" y="132" fill="#f3f5ff" font-size="52" font-weight="700" letter-spacing="-1.7">Discord Server</text>
+ <text x="46" y="189" fill="url(#line)" font-size="57" font-weight="700" letter-spacing="-1.8">Bridge</text>
+ <text x="49" y="232" fill="#b9c9e5" font-size="17">Статистика Discord в личке Telegram</text>
+ <path d="M711 131h125" stroke="#324064" stroke-width="2" stroke-dasharray="5 6"/>
+ <path d="M730 131h80m-9-8 9 8-9 8" fill="none" stroke="url(#line)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+ <rect x="597" y="76" width="113" height="113" rx="25" fill="#272653" stroke="#6862b2"/>
+ <rect x="836" y="76" width="113" height="113" rx="25" fill="#123046" stroke="#3b7796"/>
+ <path d="M626 112h55a6 6 0 0 1 6 6v27a6 6 0 0 1-6 6h-37l-12 9v-9h-6a6 6 0 0 1-6-6v-27a6 6 0 0 1 6-6z" fill="#a8a0ff"/>
+ <circle cx="644" cy="132" r="3.5" fill="#272653"/><circle cx="663" cy="132" r="3.5" fill="#272653"/>
+ <path d="m862 130 60-22-12 50-18-14-10 9 1-16z" fill="#67d5f7"/><path d="m883 137 27-19-18 26" fill="none" stroke="#19587a" stroke-width="2"/>
+ <text x="653" y="219" text-anchor="middle" fill="#d5d0ff" font-size="15" font-weight="700">Discord</text>
+ <text x="892" y="219" text-anchor="middle" fill="#bbecfc" font-size="15" font-weight="700">Telegram</text>
+</g></svg>

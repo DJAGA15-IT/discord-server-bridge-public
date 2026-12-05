@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img" aria-labelledby="title desc">
+<title id="title">Демо ответа Telegram-бота</title><desc id="desc">Команда /status показывает примерное число участников и людей онлайн, а также подключённых к голосовым каналам.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#11182c"/><stop offset="1" stop-color="#08131e"/></linearGradient></defs>
+<rect x="1" y="1" width="898" height="338" rx="24" fill="url(#bg)" stroke="#303b57"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+ <rect x="30" y="31" width="275" height="30" rx="15" fill="#232947" stroke="#3b4770"/>
+ <circle cx="46" cy="46" r="4" fill="#7cd5b3"/>
+ <text x="58" y="50" fill="#c6d9fc" font-size="12" font-weight="700" letter-spacing=".8">ДЕМО • ПРИМЕРНЫЕ ДАННЫЕ</text>
+ <text x="30" y="112" fill="#eff3ff" font-size="37" font-weight="700">/status</text>
+ <text x="31" y="151" fill="#b4c4e0" font-size="17">Одна команда в личке,</text>
+ <text x="31" y="176" fill="#b4c4e0" font-size="17">три показателя сервера.</text>
+ <path d="M32 211h247" stroke="#303b57"/>
+ <circle cx="38" cy="240" r="4" fill="#a39bfa"/><text x="50" y="245" fill="#c8d3ec" font-size="15">Участники</text>
+ <circle cx="38" cy="268" r="4" fill="#75d9ac"/><text x="50" y="273" fill="#c8d3ec" font-size="15">Онлайн</text>
+ <circle cx="38" cy="296" r="4" fill="#61c9eb"/><text x="50" y="301" fill="#c8d3ec" font-size="15">В голосовых</text>
+ <rect x="342" y="22" width="530" height="296" rx="18" fill="#101d2d" stroke="#354860"/>
+ <path d="M343 40a17 17 0 0 1 17-17h494a17 17 0 0 1 17 17v43H343z" fill="#1a2b3f"/>
+ <circle cx="368" cy="53" r="11" fill="#7875df"/><path d="m363 53 11-4-3 9-3-3-2 2v-3z" fill="#fff"/>
+ <text x="388" y="51" fill="#f4f8ff" font-size="15" font-weight="700">Discord Status Bot</text>
+ <text x="388" y="70" fill="#9db3cb" font-size="12">бот • личный чат</text>
+ <rect x="747" y="101" width="98" height="36" rx="12" fill="#23506b"/>
+ <text x="796" y="125" text-anchor="middle" fill="#ecfaff" font-size="15" font-family="DejaVu Sans Mono, monospace">/status</text>
+ <rect x="361" y="153" width="306" height="130" rx="14" fill="#20354b" stroke="#304b66"/>
+ <text x="379" y="181" fill="#eff6ff" font-size="18" font-weight="700">Демо-сервер</text>
+ <text x="379" y="209" fill="#d4e4f7" font-size="16">Участники: ≈142</text>
+ <text x="379" y="235" fill="#d4e4f7" font-size="16">Онлайн: ≈18</text>
+ <text x="379" y="261" fill="#d4e4f7" font-size="16">В голосовых: 6</text>
+</g></svg>
